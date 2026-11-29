@@ -90,7 +90,7 @@
     "name": "サーフスクールの料金はいくらですか？",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "2時間6,000円で、ボードとウェットスーツのレンタル料が含まれています。予約制です。"
+     "text": "2時間6,000円です。ボードとウェットスーツのレンタル料は別途かかります（レンタルは1日3,000円）。予約制です。"
     }
    },
    {
@@ -135,10 +135,10 @@
 
 <h2 id="price">体験・レンタルの料金</h2>
 <table class="tbl"><thead><tr><th>メニュー</th><th>料金</th><th>内容</th></tr></thead><tbody>
-<tr><td>サーフスクール</td><td>2時間 6,000円</td><td>ボードとウェットスーツのレンタル料込み。予約制</td></tr>
-<tr><td>レンタル</td><td>1日 3,000円</td><td>ボード（ショート・ファン・スポンジ）、各種ウェットスーツ</td></tr>
+<tr><td>サーフスクール</td><td>2時間 6,000円</td><td>予約制。ボード・ウェットスーツのレンタル料は別途</td></tr>
+<tr><td>レンタル</td><td>1日 3,000円（スクールとは別料金）</td><td>ボード（ショート・ファン・スポンジ）、各種ウェットスーツ</td></tr>
 </tbody></table>
-<p>はじめての方は、レンタル込みのサーフスクールがおすすめです。料金や内容は、季節や波の状況で変わる場合があります。ご予約のときにお電話でご確認ください。</p>
+<p>はじめての方は、サーフスクールとレンタルを合わせてお申し込みいただくと、道具がなくても参加できます。料金や内容は、季節や波の状況で変わる場合があります。ご予約のときにお電話でご確認ください。</p>
 
 <h2 id="coach">初心者から上級者までのステップアップコーチング</h2>
 <p>SPLASH のスクールは、体験で終わりではありません。レベルに合わせて、次の段階へ進むためのコーチングを行っています。はじめての方から上級者まで、幅広くご指導できます。</p>
@@ -184,6 +184,6 @@
 <tr><td>駐車場</td><td>店の目の前に広い駐車場あり</td></tr>
 </tbody></table>
 <p>スクールは予約制です。営業時間・定休日は、季節や波・大会の予定で変わる場合があります。事前にお電話でご予約ください。</p>
-</div><section class="faq" id="faq"><h2>よくある質問</h2><details><summary>サーフィンがまったくはじめてでも参加できますか？</summary><p>参加できます。海でのルールと安全、パドリング、立ち方を陸上で練習してから海に入ります。はじめての方から上級者まで、レベルに合わせてご指導します。</p></details><details><summary>手ぶらで行っても大丈夫ですか？</summary><p>大丈夫です。ボードとウェットスーツはレンタルでき、温水シャワーもあります。水着とタオル、帰りの着替えだけご用意ください。</p></details><details><summary>サーフスクールの料金はいくらですか？</summary><p>2時間6,000円で、ボードとウェットスーツのレンタル料が含まれています。予約制です。</p></details><details><summary>車で行けますか？駐車場はありますか？</summary><p>店の目の前に広い駐車場があります。車を停めて、店で着替えて、そのまま海へ歩いて行けます。</p></details><details><summary>すでにサーフィンをしていますが、上達のためのレッスンも受けられますか？</summary><p>受けられます。レベルに合わせたステップアップコーチングを行っています。横に走る、ターンの精度を上げる、ボードを見直すなど、今の課題に合わせてご指導します。</p></details></section></article><aside class="cta-box"><b>南房総でサーフィン体験をしませんか</b><p>白渚ポイント目の前の SPLASH。広い駐車場、レンタルボード、レンタルウェットスーツ、温水シャワー完備で、手ぶらで参加できます。ご予約はお電話（0470-47-4334）で。</p><div><a class="btn" href="tel:0470474334">電話で予約する</a><a class="btn ghost" href="https://www.instagram.com/ripstix.surfboard.splash/" target="_blank" rel="noopener">Instagram で相談</a><a class="btn ghost" href="../../#access">アクセス・営業時間</a></div></aside><section class="rel"><h2>あわせて読みたい</h2><ul><?php if (rx_live('2026-12-02')): ?><li><a href="../../column/splash-shirasuka/"><span>ショップ</span>SPLASH（スプラッシュ）白渚｜南房総・和田町のサーフショップとサーフステイ</a></li><?php endif; ?><?php if (rx_live('2026-12-04')): ?><li><a href="../../column/minamiboso-sightseeing/"><span>観光</span>南房総観光ガイド｜サーフィンの前後に寄りたい和田浦・千倉・白浜・館山のスポット</a></li><?php endif; ?><li><a href="../../column/minamiboso-surfing/"><span>ポイント</span>南房総でサーフィンするなら｜エリア別ポイント・風と季節の読み方・初心者の選び方</a></li><li><a href="../../column/shirasuka-surf-guide/"><span>ポイント</span>南房総・和田町 白渚（しらすか）のサーフポイントガイド｜波の特徴とアクセス</a></li></ul></section></main><footer class="cf"><div><b>RIPSTIX / SPLASH</b><p>千葉県南房総市和田町白渚586-2（白渚ポイント目の前）<br>TEL 0470-47-4334　運営：株式会社LTR</p></div><nav><a href="../../">トップ</a><a href="../../column/">コラム一覧</a><a href="../../#access">アクセス</a><a href="../../privacy.html">プライバシーポリシー</a><a href="https://www.instagram.com/ripstix.surfboard.splash/" target="_blank" rel="noopener">Instagram</a></nav><small>© RIPSTIX / SPLASH</small></footer>
+</div><section class="faq" id="faq"><h2>よくある質問</h2><details><summary>サーフィンがまったくはじめてでも参加できますか？</summary><p>参加できます。海でのルールと安全、パドリング、立ち方を陸上で練習してから海に入ります。はじめての方から上級者まで、レベルに合わせてご指導します。</p></details><details><summary>手ぶらで行っても大丈夫ですか？</summary><p>大丈夫です。ボードとウェットスーツはレンタルでき、温水シャワーもあります。水着とタオル、帰りの着替えだけご用意ください。</p></details><details><summary>サーフスクールの料金はいくらですか？</summary><p>2時間6,000円です。ボードとウェットスーツのレンタル料は別途かかります（レンタルは1日3,000円）。予約制です。</p></details><details><summary>車で行けますか？駐車場はありますか？</summary><p>店の目の前に広い駐車場があります。車を停めて、店で着替えて、そのまま海へ歩いて行けます。</p></details><details><summary>すでにサーフィンをしていますが、上達のためのレッスンも受けられますか？</summary><p>受けられます。レベルに合わせたステップアップコーチングを行っています。横に走る、ターンの精度を上げる、ボードを見直すなど、今の課題に合わせてご指導します。</p></details></section></article><aside class="cta-box"><b>南房総でサーフィン体験をしませんか</b><p>白渚ポイント目の前の SPLASH。広い駐車場、レンタルボード、レンタルウェットスーツ、温水シャワー完備で、手ぶらで参加できます。ご予約はお電話（0470-47-4334）で。</p><div><a class="btn" href="tel:0470474334">電話で予約する</a><a class="btn ghost" href="https://www.instagram.com/ripstix.surfboard.splash/" target="_blank" rel="noopener">Instagram で相談</a><a class="btn ghost" href="../../#access">アクセス・営業時間</a></div></aside><section class="rel"><h2>あわせて読みたい</h2><ul><?php if (rx_live('2026-12-02')): ?><li><a href="../../column/splash-shirasuka/"><span>ショップ</span>SPLASH（スプラッシュ）白渚｜南房総・和田町のサーフショップとサーフステイ</a></li><?php endif; ?><?php if (rx_live('2026-12-04')): ?><li><a href="../../column/minamiboso-sightseeing/"><span>観光</span>南房総観光ガイド｜サーフィンの前後に寄りたい和田浦・千倉・白浜・館山のスポット</a></li><?php endif; ?><li><a href="../../column/minamiboso-surfing/"><span>ポイント</span>南房総でサーフィンするなら｜エリア別ポイント・風と季節の読み方・初心者の選び方</a></li><li><a href="../../column/shirasuka-surf-guide/"><span>ポイント</span>南房総・和田町 白渚（しらすか）のサーフポイントガイド｜波の特徴とアクセス</a></li></ul></section></main><footer class="cf"><div><b>RIPSTIX / SPLASH</b><p>千葉県南房総市和田町白渚586-2（白渚ポイント目の前）<br>TEL 0470-47-4334　運営：株式会社LTR</p></div><nav><a href="../../">トップ</a><a href="../../column/">コラム一覧</a><a href="../../#access">アクセス</a><a href="../../privacy.html">プライバシーポリシー</a><a href="https://www.instagram.com/ripstix.surfboard.splash/" target="_blank" rel="noopener">Instagram</a></nav><small>© RIPSTIX / SPLASH</small></footer>
 </body>
 </html>

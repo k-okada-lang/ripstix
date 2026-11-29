@@ -82,7 +82,7 @@
     "name": "サーフボードを持っていなくてもサーフトリップできますか？",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "できます。白渚の SPLASH では、ボードとウェットスーツを1日3,000円でレンタルしています。はじめての方には、レンタル込みで2時間6,000円のサーフスクール（予約制）もあります。"
+     "text": "できます。白渚の SPLASH では、ボードとウェットスーツを1日3,000円でレンタルしています。はじめての方には、2時間6,000円のサーフスクール（予約制・レンタル料は別途）もあります。"
     }
    },
    {
@@ -156,7 +156,7 @@
 <li>濡れたものを入れる袋やバケツ</li>
 <li>小さな傷の応急処置用のリペアテープ</li>
 </ul>
-<p>ボードやウェットスーツがなくても、SPLASH でレンタル（1日3,000円）できます。はじめての方は、2時間6,000円のサーフスクール（レンタル込み・予約制）もどうぞ。</p>
+<p>ボードやウェットスーツがなくても、SPLASH でレンタル（1日3,000円）できます。はじめての方は、2時間6,000円のサーフスクール（予約制・レンタル料は別途）もどうぞ。</p>
 
 <h2 id="season">季節とウェットスーツの目安</h2>
 <table class="tbl"><thead><tr><th>季節</th><th>ウェットスーツの目安</th><th>トリップのポイント</th></tr></thead><tbody>
@@ -176,6 +176,6 @@
 <li>地元のサーファーや地域の人へのあいさつを忘れずに</li>
 </ul>
 <p>白渚の波の特徴と注意点は<a href="../../column/shirasuka-surf-guide/">白渚のサーフポイントガイド</a>で紹介しています。</p>
-</div><section class="faq" id="faq"><h2>よくある質問</h2><details><summary>南房総へのサーフトリップは日帰りと1泊、どちらがいいですか？</summary><p>日帰りでも楽しめますが、1泊すると夕方の波と翌朝いちばんの波の両方に乗れます。風やうねりが変わるチャンスも2日分あるので、良い波に当たりやすくなります。</p></details><details><summary>サーフボードを持っていなくてもサーフトリップできますか？</summary><p>できます。白渚の SPLASH では、ボードとウェットスーツを1日3,000円でレンタルしています。はじめての方には、レンタル込みで2時間6,000円のサーフスクール（予約制）もあります。</p></details><details><summary>白渚の近くにサーファー向けの宿はありますか？</summary><p>白渚ポイント目の前の SPLASH の2階が、素泊まりの宿「サーフステイ白渚」です。1人1泊3,500円（税別）で、宿泊者は駐車場と温水シャワーを無料で使えます。</p></details></section></article><aside class="cta-box"><b>週末は、白渚へ。</b><p>SPLASH は白渚ポイントの目の前。宿泊・スクール・レンタルのご予約はお電話（0470-47-4334）で。ボードのオーダーや修理の相談も、トリップのついでにどうぞ。</p><div><a class="btn" href="../../#builder">3Dでボードを組んでみる</a><a class="btn ghost" href="https://www.instagram.com/ripstix.surfboard.splash/" target="_blank" rel="noopener">Instagram で相談</a><a class="btn ghost" href="../../#access">アクセス・営業時間</a></div></aside><section class="rel"><h2>あわせて読みたい</h2><ul><li><a href="../../column/splash-shirasuka/"><span>ショップ</span>SPLASH（スプラッシュ）白渚</a></li><li><a href="../../column/minamiboso-sightseeing/"><span>観光</span>南房総観光ガイド</a></li><li><a href="../../column/minamiboso-surfing/"><span>ポイント</span>南房総でサーフィンするなら</a></li><li><a href="../../column/chiba-south-surfing/"><span>ポイント</span>千葉南でサーフィンするなら</a></li></ul></section></main><footer class="cf"><div><b>RIPSTIX / SPLASH</b><p>千葉県南房総市和田町白渚586-2（白渚ポイント目の前）<br>TEL 0470-47-4334　運営：株式会社LTR</p></div><nav><a href="../../">トップ</a><a href="../../column/">コラム一覧</a><a href="../../#access">アクセス</a><a href="../../privacy.html">プライバシーポリシー</a><a href="https://www.instagram.com/ripstix.surfboard.splash/" target="_blank" rel="noopener">Instagram</a></nav><small>© RIPSTIX / SPLASH</small></footer>
+</div><section class="faq" id="faq"><h2>よくある質問</h2><details><summary>南房総へのサーフトリップは日帰りと1泊、どちらがいいですか？</summary><p>日帰りでも楽しめますが、1泊すると夕方の波と翌朝いちばんの波の両方に乗れます。風やうねりが変わるチャンスも2日分あるので、良い波に当たりやすくなります。</p></details><details><summary>サーフボードを持っていなくてもサーフトリップできますか？</summary><p>できます。白渚の SPLASH では、ボードとウェットスーツを1日3,000円でレンタルしています。はじめての方には、2時間6,000円のサーフスクール（予約制・レンタル料は別途）もあります。</p></details><details><summary>白渚の近くにサーファー向けの宿はありますか？</summary><p>白渚ポイント目の前の SPLASH の2階が、素泊まりの宿「サーフステイ白渚」です。1人1泊3,500円（税別）で、宿泊者は駐車場と温水シャワーを無料で使えます。</p></details></section></article><aside class="cta-box"><b>週末は、白渚へ。</b><p>SPLASH は白渚ポイントの目の前。宿泊・スクール・レンタルのご予約はお電話（0470-47-4334）で。ボードのオーダーや修理の相談も、トリップのついでにどうぞ。</p><div><a class="btn" href="../../#builder">3Dでボードを組んでみる</a><a class="btn ghost" href="https://www.instagram.com/ripstix.surfboard.splash/" target="_blank" rel="noopener">Instagram で相談</a><a class="btn ghost" href="../../#access">アクセス・営業時間</a></div></aside><section class="rel"><h2>あわせて読みたい</h2><ul><li><a href="../../column/splash-shirasuka/"><span>ショップ</span>SPLASH（スプラッシュ）白渚</a></li><li><a href="../../column/minamiboso-sightseeing/"><span>観光</span>南房総観光ガイド</a></li><li><a href="../../column/minamiboso-surfing/"><span>ポイント</span>南房総でサーフィンするなら</a></li><li><a href="../../column/chiba-south-surfing/"><span>ポイント</span>千葉南でサーフィンするなら</a></li></ul></section></main><footer class="cf"><div><b>RIPSTIX / SPLASH</b><p>千葉県南房総市和田町白渚586-2（白渚ポイント目の前）<br>TEL 0470-47-4334　運営：株式会社LTR</p></div><nav><a href="../../">トップ</a><a href="../../column/">コラム一覧</a><a href="../../#access">アクセス</a><a href="../../privacy.html">プライバシーポリシー</a><a href="https://www.instagram.com/ripstix.surfboard.splash/" target="_blank" rel="noopener">Instagram</a></nav><small>© RIPSTIX / SPLASH</small></footer>
 </body>
 </html>

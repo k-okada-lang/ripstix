@@ -82,7 +82,7 @@
     "name": "サーフィンがはじめてでもスクールに参加できますか？",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "参加できます。予約制で、2時間6,000円です。ボードとウェットスーツのレンタル料が含まれているので、手ぶらで来ていただけます。"
+     "text": "参加できます。予約制で、2時間6,000円です。ボードとウェットスーツのレンタル料（1日3,000円）は別途かかりますが、道具を借りれば手ぶらで来ていただけます。"
     }
    },
    {
@@ -110,7 +110,7 @@
 <p>SPLASH は、白渚ポイントの目の前に建つ2階建てのサーフショップです。店の前がそのままポイントなので、店先から波の様子を確かめられます。</p>
 <table class="tbl"><thead><tr><th>できること</th><th>内容</th></tr></thead><tbody>
 <tr><td>泊まる</td><td>2階のサーフステイ白渚。全室から波を見られる、素泊まりの宿</td></tr>
-<tr><td>習う</td><td>予約制のサーフスクール。ボードとウェットスーツのレンタル込み</td></tr>
+<tr><td>習う</td><td>予約制のサーフスクール。ボードとウェットスーツはレンタルあり（別料金）</td></tr>
 <tr><td>借りる</td><td>ショートボード、ファンボード、スポンジボード、ウェットスーツ</td></tr>
 <tr><td>買う</td><td>ワックスなどの小物、ウェットスーツなど</td></tr>
 <tr><td>つくる</td><td>カスタムサーフボード RIPSTIX のオーダー</td></tr>
@@ -131,7 +131,7 @@
 <h2 id="school">サーフスクール</h2>
 <p>SPLASH では、予約制のサーフスクールを開いています。</p>
 <ul>
-<li><b>料金</b>：2時間 6,000円（ボードとウェットスーツのレンタル料込み）</li>
+<li><b>料金</b>：2時間 6,000円（ボードとウェットスーツのレンタル料は別途）</li>
 <li><b>予約</b>：事前にお電話でご予約ください。</li>
 </ul>
 <p>はじめての方は、まず砂浜でパドルや立ち上がり方の練習をしてから海に入ります。白渚はボトムに岩がある場所もあるので、波の小さいおだやかな日や、ビーチのポイントを選んで行うこともあります。当日の波の状況によって内容を調整します。</p>
@@ -160,6 +160,6 @@
 <tr><th>駐車場</th><td>店の目の前に白渚の駐車場あり。宿泊のお客さまは無料</td></tr>
 </tbody></table>
 <p class="note">※ 料金・営業時間・定休日は、季節や波・大会の予定で変わる場合があります。遠方からお越しの際や、宿泊・スクールのご予約は、事前にお電話でご確認ください。白渚の波の特徴は<a href="../../column/shirasuka-surf-guide/">白渚のサーフポイントガイド</a>で紹介しています。</p>
-</div><section class="faq" id="faq"><h2>よくある質問</h2><details><summary>SPLASH には泊まれますか？</summary><p>泊まれます。2階のサーフステイ白渚は素泊まりで、1人1泊3,500円（税別）です。2名部屋と3名部屋が2室ずつあり、全室から白渚の波を見られます。ご予約はお電話（0470-47-4334）でどうぞ。</p></details><details><summary>サーフィンがはじめてでもスクールに参加できますか？</summary><p>参加できます。予約制で、2時間6,000円です。ボードとウェットスーツのレンタル料が含まれているので、手ぶらで来ていただけます。</p></details><details><summary>ボードやウェットスーツは借りられますか？</summary><p>借りられます。ショートボード、ファンボード、スポンジボード、各種ウェットスーツを、1日3,000円でレンタルしています。</p></details><details><summary>SPLASH の定休日はいつですか？</summary><p>火曜日です。営業時間は9:00〜18:00ですが、季節や波・大会の予定で変わる場合があるため、遠方からお越しの際は事前にお電話でご確認ください。</p></details></section></article><aside class="cta-box"><b>白渚で、泊まって、乗って、つくる。</b><p>SPLASH は白渚ポイントの目の前。宿泊・スクール・レンタルのご予約、カスタムボードや修理のご相談は、お電話か Instagram でどうぞ。</p><div><a class="btn" href="../../#builder">3Dでボードを組んでみる</a><a class="btn ghost" href="https://www.instagram.com/ripstix.surfboard.splash/" target="_blank" rel="noopener">Instagram で相談</a><a class="btn ghost" href="../../#access">アクセス・営業時間</a></div></aside><section class="rel"><h2>あわせて読みたい</h2><ul><li><a href="../../column/ripstix-surfboard/"><span>ブランド</span>RIPSTIX（リップスティックス）とは</a></li><li><a href="../../column/shirasuka-surf-guide/"><span>ポイント</span>南房総・白渚のサーフポイントガイド</a></li><?php if (rx_live('2026-12-05')): ?><li><a href="../../column/minamiboso-surf-trip/"><span>旅</span>南房総サーフトリップ1泊2日モデルプラン</a></li><?php endif; ?><li><a href="../../column/surfboard-repair/"><span>修理</span>サーフボード修理（リペア）ガイド</a></li></ul></section></main><footer class="cf"><div><b>RIPSTIX / SPLASH</b><p>千葉県南房総市和田町白渚586-2（白渚ポイント目の前）<br>TEL 0470-47-4334　運営：株式会社LTR</p></div><nav><a href="../../">トップ</a><a href="../../column/">コラム一覧</a><a href="../../#access">アクセス</a><a href="../../privacy.html">プライバシーポリシー</a><a href="https://www.instagram.com/ripstix.surfboard.splash/" target="_blank" rel="noopener">Instagram</a></nav><small>© RIPSTIX / SPLASH</small></footer>
+</div><section class="faq" id="faq"><h2>よくある質問</h2><details><summary>SPLASH には泊まれますか？</summary><p>泊まれます。2階のサーフステイ白渚は素泊まりで、1人1泊3,500円（税別）です。2名部屋と3名部屋が2室ずつあり、全室から白渚の波を見られます。ご予約はお電話（0470-47-4334）でどうぞ。</p></details><details><summary>サーフィンがはじめてでもスクールに参加できますか？</summary><p>参加できます。予約制で、2時間6,000円です。ボードとウェットスーツのレンタル料（1日3,000円）は別途かかりますが、道具を借りれば手ぶらで来ていただけます。</p></details><details><summary>ボードやウェットスーツは借りられますか？</summary><p>借りられます。ショートボード、ファンボード、スポンジボード、各種ウェットスーツを、1日3,000円でレンタルしています。</p></details><details><summary>SPLASH の定休日はいつですか？</summary><p>火曜日です。営業時間は9:00〜18:00ですが、季節や波・大会の予定で変わる場合があるため、遠方からお越しの際は事前にお電話でご確認ください。</p></details></section></article><aside class="cta-box"><b>白渚で、泊まって、乗って、つくる。</b><p>SPLASH は白渚ポイントの目の前。宿泊・スクール・レンタルのご予約、カスタムボードや修理のご相談は、お電話か Instagram でどうぞ。</p><div><a class="btn" href="../../#builder">3Dでボードを組んでみる</a><a class="btn ghost" href="https://www.instagram.com/ripstix.surfboard.splash/" target="_blank" rel="noopener">Instagram で相談</a><a class="btn ghost" href="../../#access">アクセス・営業時間</a></div></aside><section class="rel"><h2>あわせて読みたい</h2><ul><li><a href="../../column/ripstix-surfboard/"><span>ブランド</span>RIPSTIX（リップスティックス）とは</a></li><li><a href="../../column/shirasuka-surf-guide/"><span>ポイント</span>南房総・白渚のサーフポイントガイド</a></li><?php if (rx_live('2026-12-05')): ?><li><a href="../../column/minamiboso-surf-trip/"><span>旅</span>南房総サーフトリップ1泊2日モデルプラン</a></li><?php endif; ?><li><a href="../../column/surfboard-repair/"><span>修理</span>サーフボード修理（リペア）ガイド</a></li></ul></section></main><footer class="cf"><div><b>RIPSTIX / SPLASH</b><p>千葉県南房総市和田町白渚586-2（白渚ポイント目の前）<br>TEL 0470-47-4334　運営：株式会社LTR</p></div><nav><a href="../../">トップ</a><a href="../../column/">コラム一覧</a><a href="../../#access">アクセス</a><a href="../../privacy.html">プライバシーポリシー</a><a href="https://www.instagram.com/ripstix.surfboard.splash/" target="_blank" rel="noopener">Instagram</a></nav><small>© RIPSTIX / SPLASH</small></footer>
 </body>
 </html>
