@@ -9,7 +9,8 @@ $dated = ['column/minamiboso-surfing/' => '2026-11-25', 'column/original-surfboa
 $latest = '2026-10-30';
 foreach ($dated as $p => $d) if (rx_today() >= $d) $latest = max($latest, $d);
 foreach ($pages as $p) {
-  $lm = ($p === '' || $p === 'column/') ? $latest : '2026-10-30';
+  $upd = ['column/pu-vs-eps/' => '2026-11-30', 'privacy.html' => '2026-11-30'];
+  $lm = ($p === '' || $p === 'column/') ? $latest : ($upd[$p] ?? '2026-10-30');
   echo '  <url><loc>' . htmlspecialchars($U . $p, ENT_XML1) . '</loc><lastmod>' . $lm . '</lastmod></url>' . "\n";
 }
 foreach ($dated as $p => $d) {
