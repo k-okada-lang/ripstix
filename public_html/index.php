@@ -1516,6 +1516,9 @@ var PATTERNS=[
 ];
 var PALETTE=[['ホワイト','#f4f3ee'],['ベビーピンク','#f1cfd9'],['ピンク','#e0559a'],['コーラル','#f08a6c'],['マスタード','#d0a01c'],['ライム','#b9d65a'],['ミント','#3fbf8f'],
              ['スカイ','#b7dbe8'],['オーシャン','#2d6f9e'],['ラベンダー','#b9a6dc'],['セピア','#8a6a4e'],['サンド','#d8c7a8'],['チャコール','#4a5155'],['ブラック','#16191c']];
+var LOGO_PALETTE=[['ホワイト','#f4f3ee'],['ブラック','#16191c'],['ピンク','#e0559a'],['水色','#5bbbe0'],['レッド','#d7262e']];
+function logoHex(c){c=String(c||'').toLowerCase();if(LOGO_PALETTE.some(function(p){return p[1]===c}))return c;var m=/^#([0-9a-f]{6})$/.exec(c);if(!m)return '#16191c';var v=parseInt(m[1],16),r=v>>16,g=v>>8&255,b=v&255,best='#16191c',bd=1e9;LOGO_PALETTE.forEach(function(p){var w=parseInt(p[1].slice(1),16),d=Math.pow(r-(w>>16),2)+Math.pow(g-(w>>8&255),2)+Math.pow(b-(w&255),2);if(d<bd){bd=d;best=p[1]}});return best}
+function logoColName(c){var p=LOGO_PALETTE.filter(function(x){return x[1]===String(c).toLowerCase()})[0];return p?p[0]:String(c).toUpperCase()}
 var STRINGERS=[{id:'wood',jp:'ウッド',c:'#a87a4a'},{id:'black',jp:'ブラック',c:'#1d1f22'},{id:'none',jp:'なし（EPS向け）',c:null}];
 var SYSTEMS=['FCS II','FUTURES','FCS'];
 var LOGOS=[{id:'coffin',jp:'RIP コフィン',ori:'h'},{id:'script',jp:'Ripstix スクリプト',ori:'v'},{id:'block',jp:'RIPSTIX ボックス',ori:'v'},{id:'label',jp:'YOSHIDA SHAPE',ori:'h'}];
@@ -1526,7 +1529,7 @@ var PRESETS=[
   {jp:'BABY PINK',pat:'solid',deck:'#f1dde3',accent:'#e0559a',logo:'block',ori:'v',logoColor:'#16191c',pos:{u:0,t:.4},str:'wood',pin:false},
   {jp:'MUSTARD',pat:'solid',deck:'#c79a16',accent:'#8a6a4e',logo:'label',ori:'h',logoColor:'#16191c',pos:{u:0,t:.2},str:'wood',pin:false},
   {jp:'CHARCOAL',pat:'solid',deck:'#4a5155',accent:'#16191c',logo:'coffin',ori:'h',logoColor:'#16191c',pos:{u:0,t:.4},str:'black',pin:true,pinColor:'#16191c'},
-  {jp:'SEPIA FADE',pat:'railfade',deck:'#c2a585',accent:'#231c18',logo:'coffin',ori:'h',logoColor:'#231c18',pos:{u:0,t:.2},str:'wood',pin:false},
+  {jp:'SEPIA FADE',pat:'railfade',deck:'#c2a585',accent:'#231c18',logo:'coffin',ori:'h',logoColor:'#16191c',pos:{u:0,t:.2},str:'wood',pin:false},
   {jp:'CLEAR WHITE',pat:'solid',deck:'#f7f7f3',accent:'#16191c',logo:'coffin',ori:'h',logoColor:'#16191c',pos:{u:0,t:.3},str:'wood',pin:false},
   {jp:'GREEN RAIL',pat:'solid',deck:'#e9e2d6',accent:'#3f8f3a',logo:'label',ori:'h',logoColor:'#16191c',pos:{u:0,t:.26},str:'black',pin:true,pinColor:'#3f8f3a'}
 ];
@@ -1621,7 +1624,7 @@ var cfg=JSON.parse(JSON.stringify(DEFAULT));
 function isHex(v){return typeof v==='string'&&/^#[0-9a-f]{6}$/i.test(v)}
 function num(v,lo,hi,d){v=typeof v==='string'?parseFloat(v):v;return (typeof v==='number'&&isFinite(v))?clamp(v,lo,hi):d}
 function cleanLogo(o,d){o=(o&&typeof o==='object')?o:{};var ids=LOGOS.map(function(l){return l.id}),p=(o.pos&&typeof o.pos==='object')?o.pos:{};
-  return {on:typeof o.on==='boolean'?o.on:d.on,logo:ids.indexOf(o.logo)>=0?o.logo:d.logo,ori:o.ori==='v'||o.ori==='h'?o.ori:d.ori,color:isHex(o.color)?o.color:d.color,pos:{u:num(p.u,-1,1,d.pos.u),t:num(p.t,.07,.86,d.pos.t)}}}
+  return {on:typeof o.on==='boolean'?o.on:d.on,logo:ids.indexOf(o.logo)>=0?o.logo:d.logo,ori:o.ori==='v'||o.ori==='h'?o.ori:d.ori,color:logoHex(isHex(o.color)?o.color:d.color),pos:{u:num(p.u,-1,1,d.pos.u),t:num(p.t,.07,.86,d.pos.t)}}}
 /* make any stored or incoming config safe to render: unknown values fall back to defaults, numbers are clamped to the type's range */
 function sanitize(c){
   c=(c&&typeof c==='object'&&!Array.isArray(c))?c:{};var o=JSON.parse(JSON.stringify(DEFAULT));
@@ -1946,7 +1949,7 @@ function renderVol(){
 var TARGETS=[{id:'deck',jp:'デッキ'},{id:'accent',jp:'アクセント'},{id:'bottom',jp:'ボトム'},{id:'finColor',jp:'フィン'}];
 function renderColor(){
   var pb=$('oPreset');pb.innerHTML='';
-  PRESETS.forEach(function(p){var c2=Object.assign({},cfg,{pat:p.pat,deck:p.deck,accent:p.accent,logoD:{on:true,logo:p.logo,ori:p.ori,color:p.logoColor,pos:p.pos},str:p.str,pin:p.pin,pinColor:p.pinColor||cfg.pinColor});
+  PRESETS.forEach(function(p){var c2=Object.assign({},cfg,{pat:p.pat,deck:p.deck,accent:p.accent,logoD:{on:true,logo:p.logo,ori:p.ori,color:logoHex(p.logoColor),pos:p.pos},str:p.str,pin:p.pin,pinColor:p.pinColor||cfg.pinColor});
     optBtn(pb,p.jp,null,false,function(){sprayColor('deck',p.deck,function(){applyPreset(p)})},miniBoard(c2))});
   var pa=$('oPat');pa.innerHTML='';
   PATTERNS.forEach(function(p){var c2=Object.assign({},cfg,{pat:p.id});optBtn(pa,p.jp,p.d,cfg.pat===p.id,function(){cfg.pat=p.id;if(p.id!=='solid'&&colorTarget==='deck')colorTarget='accent';save();renderAll()},miniBoard(c2))});
@@ -1965,13 +1968,13 @@ function renderColor(){
   var sb=$('oStr');sb.innerHTML='';
   STRINGERS.forEach(function(s){optBtn(sb,s.jp,null,cfg.str===s.id,function(){cfg.str=s.id;save();renderAll()})});
 }
-function swatches(box,cur,on){
+function swatches(box,cur,on,pal){
   box.innerHTML='';
-  PALETTE.forEach(function(p){var b=document.createElement('button');b.type='button';b.style.background=p[1];b.setAttribute('aria-label',p[0]);b.title=p[0];
+  (pal||PALETTE).forEach(function(p){var b=document.createElement('button');b.type='button';b.style.background=p[1];b.setAttribute('aria-label',p[0]);b.title=p[0];
     b.setAttribute('aria-pressed',cur.toLowerCase()===p[1]?'true':'false');b.addEventListener('click',function(){on(p[1])});box.appendChild(b)});
 }
 function applyPreset(p){
-  Object.assign(cfg,{pat:p.pat,deck:p.deck,accent:p.accent,str:p.str,pin:false});cfg.logoD={on:true,logo:p.logo,ori:p.ori,color:p.logoColor,pos:{u:p.pos.u,t:p.pos.t}};
+  Object.assign(cfg,{pat:p.pat,deck:p.deck,accent:p.accent,str:p.str,pin:false});cfg.logoD={on:true,logo:p.logo,ori:p.ori,color:logoHex(p.logoColor),pos:{u:p.pos.u,t:p.pos.t}};
   if(p.pinColor)cfg.pinColor=p.pinColor;cfg.botSame=true;setView('deck');save();renderAll();
 }
 function renderLogo(){
@@ -1986,11 +1989,11 @@ function renderLogo(){
   var pb=$('oPos');pb.innerHTML='';
   POSITIONS.forEach(function(p){optBtn(pb,p.jp,null,Math.abs(lo.pos.t-p.t)<.01&&Math.abs(lo.pos.u-p.u)<.01,function(){lo.pos={u:p.u,t:p.t};lo.on=true;save();renderAll()})});
   $('oriH').setAttribute('aria-pressed',lo.ori==='h'?'true':'false');$('oriV').setAttribute('aria-pressed',lo.ori==='v'?'true':'false');
-  swatches($('oLogoSw'),lo.color,function(v){lo.color=v;save();renderAll()});
+  swatches($('oLogoSw'),lo.color,function(v){lo.color=v;save();renderAll()},LOGO_PALETTE);
 }
 function colorRow(lab,hex){return '<dt>'+lab+'</dt><dd><i style="background:'+hex+'"></i>'+hex.toUpperCase()+'</dd>'}
 function posName(lo){var best=POSITIONS.reduce(function(a,p){var d=Math.hypot(p.u-lo.pos.u,(p.t-lo.pos.t)*3);return d<a.d?{d:d,p:p}:a},{d:9}).p;return best.jp+'付近'}
-function logoLine(lo){if(!lo.on)return 'なし';var l=LOGOS.filter(function(x){return x.id===lo.logo})[0];return l.jp+'（'+posName(lo)+'・'+(lo.ori==='v'?'たて':'よこ')+'・'+lo.color.toUpperCase()+'）'}
+function logoLine(lo){if(!lo.on)return 'なし';var l=LOGOS.filter(function(x){return x.id===lo.logo})[0];return l.jp+'（'+posName(lo)+'・'+(lo.ori==='v'?'たて':'よこ')+'・'+logoColName(lo.color)+'）'}
 function orderText(){
   var t=TYPE_BY[cfg.type],pat=PATTERNS.filter(function(p){return p.id===cfg.pat})[0],strg=STRINGERS.filter(function(s){return s.id===cfg.str})[0];
   var lines=['【RIPSTIX カスタムオーダー】',
@@ -3600,7 +3603,7 @@ var FAN=[
 var fdStage=$('fdStage'),fdRead=$('fdRead'),fdDef=fdRead.innerHTML;
 function fanCfg(x){var t=TYPE_BY[x[0]],o=x[1],c=JSON.parse(JSON.stringify(DEFAULT));
   Object.assign(c,{type:t.id,L:t.L[2],W:t.W[2],T:t.T[2],tail:t.tails[0],fin:t.fins[0],pat:o.pat,deck:o.deck,accent:o.accent,pin:!!o.pin,pinColor:o.pinColor||c.pinColor});
-  c.logoD={on:true,logo:o.logo,ori:o.ori||'h',color:o.logoColor||'#16191c',pos:{u:0,t:o.ori==='v'?.42:.3}};return c}
+  c.logoD={on:true,logo:o.logo,ori:o.ori||'h',color:logoHex(o.logoColor||'#16191c'),pos:{u:0,t:o.ori==='v'?.42:.3}};return c}
 FAN.forEach(function(x,k){
   var c=fanCfg(x),t=TYPE_BY[c.type],o=outline(t,c.tail,c.W,c.L),pad=1;
   var b=document.createElement('button');b.type='button';b.className='fd-board';
